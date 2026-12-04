@@ -1,0 +1,11 @@
+[
+  {
+    "title": "Messaging: Carousell’s Asynchronous Communication Platform",
+    "url": "https://medium.com/carousell-insider/messaging-carousells-asynchronous-communication-platform-fcdf197d6dc7",
+    "source": "Carousell",
+    "publishedAt": "2026-09-04",
+    "domain": "distributed-systems",
+    "tags": ["pub-sub", "job-queue", "tracing", "kafka"],
+    "summary": "Stops publishers calling every consumer directly by having platform-run handlers push Kafka messages to gRPC endpoints."
+  }
+]
