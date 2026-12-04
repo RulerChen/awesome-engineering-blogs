@@ -213,6 +213,8 @@ function sitemap(): Plugin {
         "",
       ].join("\n");
       this.emitFile({ type: "asset", fileName: "sitemap.xml", source });
+      // Cloudflare Pages still builds the old pages.dev site from this repo; this moves every old URL here for good.
+      this.emitFile({ type: "asset", fileName: "_redirects", source: `/* ${root}:splat 301\n` });
       // GitHub Pages serves it, with status 404, for any path that has no file.
       this.emitFile({
         type: "asset",
