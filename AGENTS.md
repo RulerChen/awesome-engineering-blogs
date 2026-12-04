@@ -26,6 +26,7 @@ Say the problem the team had, then what they did about it.
 No metrics, sizes, durations or counts; a tool version ("MySQL 8.0") may stay.
 Write it from the full text of the post, never from the title.
 
+Only propose a blog post that passes `docs/curation.md`.
 Before writing new entries to `data/`, list the candidates to the user as plain text, one URL per line.
 After a sweep, update the source's "Read through" date in `README.md`.
 
