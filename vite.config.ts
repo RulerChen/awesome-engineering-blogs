@@ -174,6 +174,17 @@ function roadmapPages(): Plugin {
   };
 }
 
+function sitemapUrl(loc: string, changefreq: string, priority: string): string {
+  return [
+    `  <url>`,
+    `    <loc>${loc}</loc>`,
+    `    <changefreq>${changefreq}</changefreq>`,
+    `    <priority>${priority}</priority>`,
+    `  </url>`,
+    "",
+  ].join("\n");
+}
+
 /** Build only: both pages and every roadmap topic; blog filter queries are subsets of one list, so they stay out. */
 function sitemap(): Plugin {
   let base = "/";
@@ -191,7 +202,13 @@ function sitemap(): Plugin {
       const source = [
         `<?xml version="1.0" encoding="UTF-8"?>`,
         `<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">`,
-        ...[root, roadmap, ...topics].map((url) => `  <url><loc>${url}</loc></url>`),
+        "",
+        `  <!-- Blog List -->`,
+        sitemapUrl(root, "weekly", "1.0"),
+        `  <!-- Roadmap -->`,
+        sitemapUrl(roadmap, "monthly", "0.9"),
+        `  <!-- Roadmap Topics -->`,
+        ...topics.map((loc) => sitemapUrl(loc, "monthly", "0.8")),
         `</urlset>`,
         "",
       ].join("\n");
