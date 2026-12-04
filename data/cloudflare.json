@@ -1,5 +1,14 @@
 [
   {
+    "title": "Choosing QuePaxa, an unusual consensus algorithm",
+    "url": "https://blog.cloudflare.com/choosing-quepaxa/",
+    "source": "Cloudflare",
+    "publishedAt": "2026-11-11",
+    "domain": "distributed-systems",
+    "tags": ["consensus", "multi-region"],
+    "summary": "Leader-based consensus stalls on flaky global links, so Meerkat uses QuePaxa, which needs no leader or fault detector."
+  },
+  {
     "title": "Under the hood, off the hot path: How D1 scales to millions of databases",
     "url": "https://blog.cloudflare.com/d1-control-plane/",
     "source": "Cloudflare",

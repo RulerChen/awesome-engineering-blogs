@@ -1,5 +1,23 @@
 [
   {
+    "title": "How Uber Validates Failover Resilience In Production",
+    "url": "https://www.uber.com/us/en/blog/validating-production-failovers/",
+    "source": "Uber",
+    "publishedAt": "2026-12-03",
+    "domain": "reliability",
+    "tags": ["failover", "testing"],
+    "summary": "Failover drills were rare, so Muttloader drains live traffic onto fewer hosts under a PID loop to hold a CPU target."
+  },
+  {
+    "title": "Introducing Shard Manager",
+    "url": "https://www.uber.com/us/en/blog/introducing-shard-manager/",
+    "source": "Uber",
+    "publishedAt": "2026-11-11",
+    "domain": "distributed-systems",
+    "tags": ["coordination", "sharding"],
+    "summary": "Ringpop's count-based hashing left hot hosts, so Shard Manager places shards by the load each app reports."
+  },
+  {
     "title": "Translations at Scale: Memory Optimization Techniques That Kept Uber's P99 Under 1ms",
     "url": "https://www.uber.com/blog/translations-at-scale/",
     "source": "Uber",

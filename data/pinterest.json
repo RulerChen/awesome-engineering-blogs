@@ -1,5 +1,14 @@
 [
   {
+    "title": "Safe and Efficient Multi-Epoch Embedding Training",
+    "url": "https://medium.com/pinterest-engineering/safe-and-efficient-multi-epoch-embedding-training-103bec2abc83",
+    "source": "Pinterest",
+    "publishedAt": "2026-11-06",
+    "domain": "machine-learning",
+    "tags": ["training", "recommendation"],
+    "summary": "Longer ID embedding training overfit ranking models, so Pinterest freezes the tables until late and prefetches lookups."
+  },
+  {
     "title": "Evolving Pinterest's Embedding Retrieval Platform",
     "url": "https://medium.com/pinterest-engineering/evolving-pinterests-embedding-retrieval-platform-aede4e831e01",
     "source": "Pinterest",

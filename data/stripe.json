@@ -1,5 +1,14 @@
 [
   {
+    "title": "Learning from explanations",
+    "url": "https://stripe.dev/blog/learning-from-explanations",
+    "source": "Stripe",
+    "publishedAt": "2026-11-19",
+    "domain": "machine-learning",
+    "tags": ["training", "llm"],
+    "summary": "Tuning on labels plus explanations diluted fraud decisions, so Stripe trains labels first, then distills explanations."
+  },
+  {
     "title": "Building a data plane from scratch: Stripe’s own high-performance distributed proxy",
     "url": "https://stripe.dev/blog/building-a-data-plane-from-scratch-stripes-own-high-performance-distributed-proxy",
     "source": "Stripe",

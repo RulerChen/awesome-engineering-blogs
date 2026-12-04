@@ -1,5 +1,14 @@
 [
   {
+    "title": "Extending LLDB to Debug Applications That Span CPUs and GPUs",
+    "url": "https://engineering.fb.com/2026/11/09/developer-tools/extending-lldb-to-debug-applications-that-span-cpus-and-gpus/",
+    "source": "Meta",
+    "publishedAt": "2026-11-09",
+    "domain": "programming",
+    "tags": ["hardware"],
+    "summary": "Folding CPU and GPU state into one process model bloats a debugger, so LLDB plugins debug the GPU as a second target."
+  },
+  {
     "title": "ZGateway: Learnings from Putting a Proxy in Front of ZippyDB",
     "url": "https://engineering.fb.com/2026/09/03/core-infra/zgateway-proxy-zippydb-meta/",
     "source": "Meta",

@@ -1,5 +1,14 @@
 [
   {
+    "title": "How two engineer side projects became the agent taking action inside Dropbox",
+    "url": "https://dropbox.tech/machine-learning/how-two-engineer-side-projects-became-the-agent-taking-action-inside-dropbox",
+    "source": "Dropbox",
+    "publishedAt": "2026-11-05",
+    "domain": "machine-learning",
+    "tags": ["agent", "isolation", "access-control"],
+    "summary": "Agents editing user files need limits, so Dropbox runs each in a snapshot VM with host-side permission checks and undo."
+  },
+  {
     "title": "Improving storage efficiency in Magic Pocket, our immutable blob store",
     "url": "https://dropbox.tech/infrastructure/improving-storage-efficiency-in-magic-pocket-our-immutable-blob-store",
     "source": "Dropbox",

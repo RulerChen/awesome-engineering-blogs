@@ -1,5 +1,14 @@
 [
   {
+    "title": "Sashiko: Lessons from building an agentic code review system for Linux",
+    "url": "https://cloud.google.com/blog/products/application-development/lessons-from-building-sashiko-an-agentic-code-review-system/",
+    "source": "Google",
+    "publishedAt": "2026-11-18",
+    "domain": "programming",
+    "tags": ["llm", "agent"],
+    "summary": "LLM reviewers stop at the first bug, so Sashiko splits Linux patch review into focused finders and per-bug verifiers."
+  },
+  {
     "title": "How Google Does It: Building the largest known Kubernetes cluster, with 130,000 nodes",
     "url": "https://cloud.google.com/blog/products/containers-kubernetes/how-we-built-a-130000-node-gke-cluster",
     "source": "Google",

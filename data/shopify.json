@@ -1,5 +1,23 @@
 [
   {
+    "title": "TreeWalker: Avoiding redundant work across rows and trees",
+    "url": "https://shopify.engineering/treewalker",
+    "source": "Shopify",
+    "publishedAt": "2026-12-02",
+    "domain": "machine-learning",
+    "tags": ["inference"],
+    "summary": "Delivery forecasts re-walked the same trees per date, so TreeWalker shares decisions across rows with prepared masks."
+  },
+  {
+    "title": "Reflex: an architecture for building mobile apps with agents",
+    "url": "https://shopify.engineering/reflex",
+    "source": "Shopify",
+    "publishedAt": "2026-11-05",
+    "domain": "frontend",
+    "tags": ["mobile", "testing", "agent"],
+    "summary": "Device-bound tests were too slow for agents, so Shopify runs app logic headless and drives ViewModels from a CLI."
+  },
+  {
     "title": "Cross-store product clustering across millions of stores",
     "url": "https://shopify.engineering/catalog-clustering-part-ii",
     "source": "Shopify",

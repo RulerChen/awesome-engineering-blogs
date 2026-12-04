@@ -1,5 +1,14 @@
 [
   {
+    "title": "Inside the Codex sandbox",
+    "url": "https://openai.com/index/inside-the-codex-sandbox",
+    "source": "OpenAI",
+    "publishedAt": "2026-11-18",
+    "domain": "security",
+    "tags": ["isolation", "agent"],
+    "summary": "Containers can't run host toolchains, so Codex sandboxes commands in place with Seatbelt, bwrap, seccomp and a proxy."
+  },
+  {
     "title": "Scaling Git at OpenAI",
     "url": "https://openai.com/index/scaling-git-at-openai",
     "source": "OpenAI",

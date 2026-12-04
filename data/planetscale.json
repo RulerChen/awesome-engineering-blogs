@@ -1,5 +1,23 @@
 [
   {
+    "title": "What would Postgres do?",
+    "url": "https://planetscale.com/blog/what-would-postgres-do",
+    "source": "PlanetScale",
+    "publishedAt": "2026-12-02",
+    "domain": "database",
+    "tags": ["sharding", "testing", "postgresql"],
+    "summary": "Neki's planner picks among many plans per query, so tests sweep stats for plan variants and diff each against Postgres."
+  },
+  {
+    "title": "Designing a reliable unplanned failover",
+    "url": "https://planetscale.com/blog/designing-a-reliable-unplanned-failover",
+    "source": "PlanetScale",
+    "publishedAt": "2026-11-05",
+    "domain": "database",
+    "tags": ["replication", "failover", "postgresql"],
+    "summary": "An unreachable Postgres primary may be alive, so Neki fails over only if replicas agree, then promotes the furthest WAL."
+  },
+  {
     "title": "What gets TOASTed in Postgres",
     "url": "https://planetscale.com/blog/what-gets-toasted-in-postgres",
     "source": "PlanetScale",

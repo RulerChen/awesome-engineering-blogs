@@ -1,5 +1,14 @@
 [
   {
+    "title": "Training and Serving Multimodal LLMs in Production",
+    "url": "https://www.canva.dev/blog/engineering/local-jev-multimodal-llms-in-production/",
+    "source": "Canva",
+    "publishedAt": "2026-11-30",
+    "domain": "machine-learning",
+    "tags": ["inference", "training", "llm"],
+    "summary": "A fine-tuned VLM spent its latency decoding known JSON tokens, so Canva drafts the template with speculative decoding."
+  },
+  {
     "title": "Session revocations at scale",
     "url": "https://www.canva.dev/blog/engineering/session-revocations-at-scale/",
     "source": "Canva",

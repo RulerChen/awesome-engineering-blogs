@@ -1,5 +1,14 @@
 [
   {
+    "title": "De-identifying text at scale: How Airbnb protects personal data in AI training",
+    "url": "https://medium.com/airbnb-engineering/de-identifying-text-at-scale-how-airbnb-protects-personal-data-in-ai-training-32f3ff8ff7d0",
+    "source": "Airbnb",
+    "publishedAt": "2026-11-17",
+    "domain": "security",
+    "tags": ["machine-learning"],
+    "summary": "Training models on user messages risked leaking PII, so Airbnb extends Presidio to swap it for consistent fake values."
+  },
+  {
     "title": "Skipper: Building Airbnb’s embedded workflow engine",
     "url": "https://medium.com/airbnb-engineering/skipper-building-airbnbs-embedded-workflow-engine-f6c34552146f",
     "source": "Airbnb",

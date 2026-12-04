@@ -1,9 +1,20 @@
 [
   {
+    "title": "Inside GitHub’s new Git storage architecture",
+    "url": "https://blog.github.com/engineering/architecture-optimization/inside-githubs-new-git-storage-architecture/",
+    "source": "GitHub",
+    "publishedAt": "2026-11-05",
+    "series": "github-agent-scale-git",
+    "domain": "database",
+    "tags": ["object-storage", "consensus", "version-control", "git"],
+    "summary": "Agent-busy repos outgrew Spokes' replicated disks, so GitHub keeps packs in Blob Storage and refs in a quorum log."
+  },
+  {
     "title": "The bridge to agent-scale Git infrastructure",
     "url": "https://github.blog/engineering/architecture-optimization/the-bridge-to-agent-scale-git-infrastructure/",
     "source": "GitHub",
     "publishedAt": "2026-10-21",
+    "series": "github-agent-scale-git",
     "domain": "database",
     "tags": ["replication", "object-storage", "multi-region", "migration", "git"],
     "summary": "Busy repos couldn't take cross-region quorum latency, so Spokes moves write serialization from repository to reference."

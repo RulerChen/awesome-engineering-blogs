@@ -1,5 +1,14 @@
 [
   {
+    "title": "Scaling Jira to ~6M Versions",
+    "url": "https://www.atlassian.com/blog/jira/scaling-jira-to-6m-versions",
+    "source": "Atlassian",
+    "publishedAt": "2026-11-11",
+    "domain": "database",
+    "tags": ["postgresql"],
+    "summary": "Jira version functions loaded every version per query, so lookups now scope to the project or split the ID list."
+  },
+  {
     "title": "Scaling StreamHub: Transitioning from Kinesis to Kafka for 145 Billion Daily Events",
     "url": "https://www.atlassian.com/blog/how-we-build/scaling-streamhub-transitioning-from-kinesis-to-kafka-for-145-billion-daily-events",
     "source": "Atlassian",

@@ -1,5 +1,14 @@
 [
   {
+    "title": "AI coding agents on Amazon EC2 Mac: How Cognition scales Devin for macOS",
+    "url": "https://aws.amazon.com/blogs/architecture/ai-coding-agents-on-amazon-ec2-mac-how-cognition-scales-devin-for-macos/",
+    "source": "Amazon",
+    "publishedAt": "2026-11-19",
+    "domain": "infrastructure",
+    "tags": ["isolation", "agent"],
+    "summary": "Devin needed real Macs to test iOS apps, so Cognition boots a macOS VM per session on EC2 Mac with snapshot disks."
+  },
+  {
     "title": "AWS contributes a large-transaction binary log optimization to MySQL",
     "url": "https://aws.amazon.com/blogs/database/aws-contributes-a-large-transaction-binary-log-optimization-to-mysql/",
     "source": "Amazon",

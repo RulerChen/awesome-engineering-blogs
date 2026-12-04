@@ -1,5 +1,23 @@
 [
   {
+    "title": "How we secure Figma’s multiplayer agent platform",
+    "url": "https://www.figma.com/blog/how-we-secure-figmas-multiplayer-agent-platform/",
+    "source": "Figma",
+    "publishedAt": "2026-12-02",
+    "domain": "security",
+    "tags": ["access-control", "isolation", "agent"],
+    "summary": "Untrusted agent code held reusable user tokens, so Figma scopes FigJWTs and binds each to its own sandbox with AEAD."
+  },
+  {
+    "title": "How Figma manages sandboxes at scale",
+    "url": "https://www.figma.com/blog/how-figma-manages-sandboxes-at-scale/",
+    "source": "Figma",
+    "publishedAt": "2026-11-04",
+    "domain": "infrastructure",
+    "tags": ["isolation", "control-plane", "autoscaling"],
+    "summary": "AI features needed sandboxes across providers, so Nimbus serves warm, policy-bound ones from a shared control plane."
+  },
+  {
     "title": "Improving performance in the layers panel",
     "url": "https://www.figma.com/blog/improving-performance-in-the-layers-panel/",
     "source": "Figma",

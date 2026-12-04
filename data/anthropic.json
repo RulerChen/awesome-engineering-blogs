@@ -1,5 +1,14 @@
 [
   {
+    "title": "Migrating our Messages API to Rust",
+    "url": "https://www.anthropic.com/research/migrating-api-to-rust",
+    "source": "Anthropic",
+    "publishedAt": "2026-11-25",
+    "domain": "programming",
+    "tags": ["testing", "agent", "migration", "rust"],
+    "summary": "Tests couldn't prove a Rust Messages API matched Python, so Anthropic shadowed production and fingerprinted step diffs."
+  },
+  {
     "title": "Redesigning source control at Anthropic",
     "url": "https://www.anthropic.com/engineering/redesigning-source-control",
     "source": "Anthropic",

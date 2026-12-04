@@ -1,5 +1,32 @@
 [
   {
+    "title": "Liger-Kernel: Towards a multi-DSL kernel library",
+    "url": "https://www.linkedin.com/blog/engineering/infrastructure/liger-kernel-towards-a-multi-dsl-kernel-library",
+    "source": "LinkedIn",
+    "publishedAt": "2026-12-01",
+    "domain": "machine-learning",
+    "tags": ["training", "hardware"],
+    "summary": "Triton couldn't match cuBLAS in fused GEMMs or overlap multi-GPU reductions, so Liger adds CuTe DSL and CUDA kernels."
+  },
+  {
+    "title": "The Database Pin: Zero-Downtime Database Migrations with Strong Read-After-Write Consistency",
+    "url": "https://www.linkedin.com/blog/engineering/infrastructure/the-database-pin-zero-downtime-database-migrations-with-strong-read-after-write-consistency",
+    "source": "LinkedIn",
+    "publishedAt": "2026-11-26",
+    "domain": "database",
+    "tags": ["consistency", "migration", "mysql"],
+    "summary": "Billing couldn't pause to leave Oracle, so each entity routes by a self-expiring pin that outranks the MySQL ramp flag."
+  },
+  {
+    "title": "How LinkedIn Runs Compute: Self-Managed Kubernetes on 500,000+ Bare-Metal Servers",
+    "url": "https://www.linkedin.com/blog/engineering/infrastructure/how-linkedin-runs-compute-self-managed-kubernetes-on-500000-bare-metal-servers",
+    "source": "LinkedIn",
+    "publishedAt": "2026-11-19",
+    "domain": "infrastructure",
+    "tags": ["stateful-workload", "control-plane", "kubernetes", "etcd"],
+    "summary": "A homegrown scheduler grew hard to evolve, so LinkedIn runs bare-metal Kubernetes with workload-gated node disruptions."
+  },
+  {
     "title": "Rebuilding LinkedIn's Tracking Infrastructure: Scaling, Migrating, and Hardening a High-Volume Event Pipeline",
     "url": "https://www.linkedin.com/blog/engineering/infrastructure/rebuilding-linkedins-tracking-infrastructure-scaling-migrating-and-hardening-a-high-volume-event-pipeline",
     "source": "LinkedIn",
