@@ -18,15 +18,6 @@
     "summary": "Replaces Graphite's whisper files, whose random per-metric writes maxed out SSD I/O, with CarbonJ on embedded RocksDB."
   },
   {
-    "title": "How to ETL at Petabyte-Scale with Trino",
-    "url": "https://engineering.salesforce.com/how-to-etl-at-petabyte-scale-with-trino-5fe8ac134e36/",
-    "source": "Salesforce",
-    "publishedAt": "2021-10-12",
-    "domain": "data",
-    "tags": ["etl", "query-engine", "trino"],
-    "summary": "Works around Trino's lack of mid-query fault tolerance by running Huron's ETL as short INSERTs, cheap to retry."
-  },
-  {
     "title": "Evolution of Region Assignment in the Apache HBase Architecture — Part 3",
     "url": "https://engineering.salesforce.com/evolution-of-region-assignment-in-the-apache-hbase-architecture-part-3-e03b814ae92/",
     "source": "Salesforce",

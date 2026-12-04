@@ -64,16 +64,6 @@
     "summary": "Relieves a maxed-out MySQL with slow schema migrations by sharding on user_id in Vitess, gated by query verifiers."
   },
   {
-    "title": "Performance Testing At Scale-for BFCM and Beyond",
-    "url": "https://shopify.engineering/scale-performance-testing",
-    "source": "Shopify",
-    "publishedAt": "2023-01-27",
-    "series": "shopify-bfcm-perf-testing",
-    "domain": "reliability",
-    "tags": ["testing"],
-    "summary": "Picks full-scale BFCM load tests over a scaled model because added connections alone overloaded upstreams at idle."
-  },
-  {
     "title": "Spin Infrastructure Adventures: Containers, Systemd, and CGroups",
     "url": "https://shopify.engineering/spin-infrastructure-adventures-containers-systemd-cgroups",
     "source": "Shopify",
@@ -126,7 +116,7 @@
     "publishedAt": "2021-07-09",
     "series": "shopify-trino-performance",
     "domain": "data",
-    "tags": ["query-engine", "trino"],
+    "tags": ["query-engine"],
     "summary": "Traces Trino stalls that bigger workers did not fix to coordinator lock contention, then caps concurrent queries."
   },
   {

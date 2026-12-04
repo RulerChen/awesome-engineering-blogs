@@ -192,7 +192,6 @@ export const TECHNOLOGIES: string[] = [
   "spark",
   "tensorflow",
   "thrift",
-  "trino",
   "vitess",
   "webassembly",
   "zookeeper",
@@ -218,6 +217,7 @@ export const ALIASES = new Map<string, string>([
   ["schema", "database"],
   ["schema-change", "database"],
   ["storage", "database"],
+  ["trino", "query-engine"],
   ["wasm", "webassembly"],
   ["yarn", "hadoop"],
 ]);

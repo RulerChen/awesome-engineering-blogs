@@ -175,16 +175,6 @@
     "summary": "Traces SSR deploy timeouts to renders interleaving in one Node process, then has HAProxy queue requests one per worker."
   },
   {
-    "title": "Building Services at Airbnb, Part 2",
-    "url": "https://medium.com/airbnb-engineering/building-services-at-airbnb-part-2-142be1c5d506",
-    "source": "Airbnb",
-    "publishedAt": "2018-05-15",
-    "series": "airbnb-building-services",
-    "domain": "reliability",
-    "tags": ["metrics", "microservice"],
-    "summary": "Fixes alert gaps and ad hoc metrics with uniform metrics and per-method alerts generated from Thrift IDL annotations."
-  },
-  {
     "title": "Listing Embeddings in Search Ranking",
     "url": "https://medium.com/airbnb-engineering/listing-embeddings-for-similar-listing-recommendations-and-real-time-personalization-in-search-601172f7603e",
     "source": "Airbnb",

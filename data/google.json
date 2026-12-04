@@ -9,15 +9,6 @@
     "summary": "LLM reviewers stop at the first bug, so Sashiko splits Linux patch review into focused finders and per-bug verifiers."
   },
   {
-    "title": "How Google Does It: Building the largest known Kubernetes cluster, with 130,000 nodes",
-    "url": "https://cloud.google.com/blog/products/containers-kubernetes/how-we-built-a-130000-node-gke-cluster",
-    "source": "Google",
-    "publishedAt": "2025-11-22",
-    "domain": "infrastructure",
-    "tags": ["control-plane", "caching", "kubernetes"],
-    "summary": "Stops reads from swamping a huge GKE cluster's datastore by serving consistent and paged lists from API server memory."
-  },
-  {
     "title": "Colossus: the secret ingredient in Rapid Storage’s high performance",
     "url": "https://cloud.google.com/blog/products/storage-data-transfer/how-the-colossus-stateful-protocol-benefits-rapid-storage",
     "source": "Google",
