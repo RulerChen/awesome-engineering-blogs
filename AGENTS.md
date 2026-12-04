@@ -22,6 +22,7 @@ Write it from the full text of the post, never from the title.
 
 Only propose a blog post that passes `docs/curation.md`.
 Before writing new entries to `data/`, list the candidates to the user as plain text, one URL per line.
+Whenever a reply names posts, give each one's original URL from its `url` field.
 After a sweep, update the source's "Read through" date in `README.md`.
 
 ## Git and code
