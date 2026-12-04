@@ -13,7 +13,7 @@ import { ROADMAP_INDEX_FILE, type RoadmapInput } from "./src/shared/roadmap.js";
 import { PAGE_TITLES, ROADMAP_PATH, topicPath } from "./src/shared/site.js";
 
 /** The production host; sitemap and share-preview URLs must be absolute. */
-const SITE_ORIGIN = "https://awesome-engineering-blogs.pages.dev";
+const SITE_ORIGIN = "https://rulerchen.github.io";
 
 /** The latin halves of the two faces in base.css; every page draws text in both. */
 const FONTS = ["bricolage-grotesque-latin.woff2", "nunito-sans-latin.woff2"];
@@ -213,13 +213,7 @@ function sitemap(): Plugin {
         "",
       ].join("\n");
       this.emitFile({ type: "asset", fileName: "sitemap.xml", source });
-      // Without it the host's SPA fallback answers /robots.txt with index.html, which crawlers read as garbage.
-      this.emitFile({
-        type: "asset",
-        fileName: "robots.txt",
-        source: `User-agent: *\nAllow: /\n\nSitemap: ${root}sitemap.xml\n`,
-      });
-      // Its presence turns off the host's SPA fallback, so unknown paths get a real 404 instead of a soft one.
+      // GitHub Pages serves it, with status 404, for any path that has no file.
       this.emitFile({
         type: "asset",
         fileName: "404.html",
@@ -345,6 +339,6 @@ function liveData(): Plugin {
 }
 
 export default defineConfig({
-  base: "/",
+  base: "/awesome-engineering-blogs/",
   plugins: [vue(), sharedHead(), roadmapPages(), sitemap(), prerender(), liveData()],
 });

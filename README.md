@@ -9,7 +9,7 @@
 </p>
 
 <p align="center">
-  <b><a href="https://awesome-engineering-blogs.pages.dev/">Browse the list →</a></b>
+  <b><a href="https://rulerchen.github.io/awesome-engineering-blogs/">Browse the list →</a></b>
 </p>
 
 ## Sources
